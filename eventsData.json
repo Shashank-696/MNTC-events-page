@@ -1,0 +1,170 @@
+﻿[
+    {
+        "title":  "NASA Space Apps Challenge",
+        "date":  "Sept 08, 2019 - Sept 09, 2019",
+        "desc":  "Does the name NASA give you goosebumps? Ever been stirred with the idea of being felicitated at NASA? This event was the perfect opportunity for all those whose answers are yes! The starting step of the roadmap for the opportunity to work on the NASA space app accelerator, this hackathon allowed you to dream your greatest dreams.",
+        "category":  "hackathon",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Fnasa.jpg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "Brain darts",
+        "date":  "April 01, 2021 - April 02, 2021",
+        "desc":  "Just like a vector, the magnitude is not the only thing that matters in Brain Darts .As you witness your scores run riot, just by a correct sense of direction!!!Miss and see yourself fall behind on the leaderboad. Hit and youâ€™ll see yourself reach the pinnacle!!!And, as you decide amongst yourselves who has the better aim, Team Aavishkar presents before you BRAIN DARTS! Can you aim for the eyeâ€¦ Arjuna?",
+        "category":  "math",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Fbrain.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "Knock Knock",
+        "date":  "April 02, 2021 - April 03, 2021",
+        "desc":  "Solve as many questions as you can in the least time possible and experience the thrill of seeing your name at the very top",
+        "category":  "math",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Fknock.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "Ankshala",
+        "date":  "May 18 2021 - May 18,2021",
+        "desc":  "Is the adrenaline rush whilst solving reasoning problems, mind-boggling equations and seemingly insurmountable sequences and series the reason why math excites you more than the other subjects? Do you aspire to crack exams like JEE, IMO, NTSE, KVPY, ISI etc.? Aptitude is definitely your forte. Well, fellow Math Nerds, youâ€™re at the right place as Maths N Tech Club, NIT Durgapur in association with Swadesh Academics powered by Swadesh Softwares brings to you ANKSHALA, a golden opportunity to help you analyze your proficiency in mathematics. Given below are certain things you need to know about the exam:",
+        "category":  "math",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Fankshala.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "Tech Orbis 2.0",
+        "date":  "May 30 2021",
+        "desc":  "Maths N Tech Club is back with the newest version of our Global tour event- TechOrbis 2.0. Technology is spread all over the world and so are our clues.",
+        "category":  "hackathon",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Ftechorbis2.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "Ideathon",
+        "date":  "September 19 2021 - October 01 2021",
+        "desc":  "The perfect opportunity to share your ideas with the world. If innovation is your forte, then Ideathon is what you wish for! We invite all developers, who dream big and aspire to innovate to participate in this new and innovative hackathon and showcase your best in front of our exemplary panel of judges.",
+        "category":  "hackathon",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Fideathon.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "Breakout 1.0",
+        "date":  "Nov 10 2021",
+        "desc":  "Synchronicity has taken place. It\u0026#x27;s your only chance to break free. But remember, only one can make it through. Gear up for this escape room event with a subtle twist.",
+        "category":  "gaming",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Fbreakout.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "Eventually 4.0",
+        "date":  "Dec 29 2021 - Jan 2 2022",
+        "desc":  "Maths N Tech Club is back with the 4th edition of EVENTually, an annual online picture-connect event where you are required to decipher the word symbolised by a set of images with the help of hints to steer your thinking process.",
+        "category":  "gaming",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Feventually4.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "Mergers Alliance",
+        "date":  "Jun 16 2022 - Jun 19 2022",
+        "desc":  "Maths N Tech Club brings to you the first edition of Mergers Alliance, an online case study event where you will be a part of an alliance aiming to work on a companyâ€™s loopholes.",
+        "category":  "workshop",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Fmergersalliance.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "Breakout 2.0",
+        "date":  "Jul 25 2022",
+        "desc":  "There is a mysterious mansion sealed off with magic by a group of riddlers who have kept all participants captive. Escape requires solving the mystical questions that will open the doors to the outside world.",
+        "category":  "gaming",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Fbreakout2.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "Campusudo",
+        "date":  "Oct 16 2022",
+        "desc":  "Maths N Tech Club is soon bringing to you all, the first ever version of \u0026#x27;Campusudo\u0026#x27;, an offline intrepid hunting game, that will have your brains engaged in mind boggling assumptions and leave you craving for more.",
+        "category":  "gaming",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Fcampasudo.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "TechOrbis 3.O",
+        "date":  "Dec 16 2022",
+        "desc":  "I am Buzz Lightyear lost in space in a bit of a pickle here. Astronauts, I beckon you to put on your thinking space suit and connect the dots to find the coordinates that lead us to our destination.",
+        "category":  "hackathon",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Ftechorbis3.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "Graphic Design Workshop",
+        "date":  "Jan 22 2022 - Jan 23 2022",
+        "desc":  "Maths N Tech Club presents to you a two-day workshop on Graphic Design where you get to explore the creator inside of you.",
+        "category":  "workshop",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Fgd.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "A Session With Striver",
+        "date":  "Jan 15 2023",
+        "desc":  "At this point in our college careers, we have observed the value of YouTube sessions.Especially in the field of coding, where the majority of us have set milestones and revered some of our YouTube gurus. What if you were able to meet them in person one day?",
+        "category":  "workshop",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Fstriver.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "Stock Market Workshop",
+        "date":  "Jan 29 2023",
+        "desc":  "Do you ever imagine yourself as a star investor ruling the markets of the Stock Exchange and reaping sumptuous? Isnâ€™t it worth it to take a chance to be the one, to be the billionaires?",
+        "category":  "workshop",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Fstockmarket.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "Call Out Sherlock",
+        "date":  "March 10, 2023",
+        "desc":  "Will you be excited to hear that we are back again with an enthralling opportunity to unleash the hidden detective inside of you?",
+        "category":  "gaming",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Fcos.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "House Of Cups",
+        "date":  "March 10, 2023",
+        "desc":  "Because Team Aavishkar is bringing to you an astonishing game of thrill and delight through HOUSE OF CUPS. Form your houses and protect them from demolition.",
+        "category":  "gaming",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Fhouseofcups.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "Matrix",
+        "date":  "March 10, 2023",
+        "desc":  "This Aarohan relive those adrenaline packed days of family game nights, those same tears of defeat, the roars of success and the incessant praying for the dice to roll in your favour! Team Aavishkar brings to you the chance of travelling down the memory lane, with twist of numbers and logic: MATRIX,the perfect amalgamation of traditional board games and old school maths!!!",
+        "category":  "math",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Fmatrix.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "Darwinia",
+        "date":  "March 11, 2023",
+        "desc":  "Have you ever thought of playing football online rather than going to the field?, This Aarohan, Team Aavishkar brings to you DARWINIA, a football match for all the soccer enthusiasts out there, with numerous twists and turns.",
+        "category":  "math",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Fdarwinia.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "Digital Marketing Workshop",
+        "date":  "March 11, 2023 - March 12, 2023",
+        "desc":  "Digital Marketing is really important in today\u0026#x27;s world. You can make a really good product, but without proper marketing, it is destined for failure. Marketing can make or break an organisation.",
+        "category":  "workshop",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Fdigital.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "Kryptic",
+        "date":  "March 11, 2023",
+        "desc":  "Is adrenaline rush what you crave for whilst cracking codes? Fascinated by bizarre ciphers? Last Aarohan, MNTC, as part of Team Aavishkar organized KRYPTIC, to put one\u0026#x27;s crypto-hungry soul to rest. Diving deeper into an enigmatic World of Cryptology and sailing through a trail of codes, one had to decipher them to climb up to the pinnacle!",
+        "category":  "gaming",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Fkryptic.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "Tech Charades",
+        "date":  "March 11, 2023",
+        "desc":  "Remember those lockdown days where all time would be spent playing skribbl and wondering how much more time would be wasted like this? Well, guess what? It was not all in vain! It was finally time to put all those guessing skills to test, as last Aarohan, MNTC, as a part of Team Aavishkar brought to all in a whole new pattern- Tech Charades!",
+        "category":  "gaming",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Ftech.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "Terrorist takedown",
+        "date":  "March 11, 2023",
+        "desc":  "Do you pose a keen desire to explore the unknown? We feel you, Master Snow. The Nightâ€™s Watch is definitely not your place. Last Aarohan, MNTC organized the annual edition of the prolific treasure hunt, TERRORIST TAKEDOWN! As one reached out to the east of Essos and to the west of Westeros, each careful step unraveled a series of mysteries.",
+        "category":  "gaming",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Fterrorist.jpeg\u0026w=3840\u0026q=75"
+    },
+    {
+        "title":  "Clash Of Titans",
+        "date":  "March 12,2023 - March 12, 2023",
+        "desc":  "Do you remember how much fun it was to watch those game shows with your family back in the day? Those enjoyable, heartwarming, and humorous games.",
+        "category":  "hackathon",
+        "image":  "https://mntcnitdgp.co.in/_next/image?url=%2Fimages%2Fevent%20images%2Fcot.jpeg\u0026w=3840\u0026q=75"
+    }
+]
